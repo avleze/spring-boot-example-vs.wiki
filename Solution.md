@@ -1,3 +1,4 @@
+```Dockerfile
 version: "3.9"
 services:
   db:
@@ -23,3 +24,4 @@ services:
       - db
     profiles:
       - debug
+```
