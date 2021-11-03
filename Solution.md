@@ -1,4 +1,4 @@
-```Dockerfile
+```YAML
 version: "3.9"
 services:
   db:
